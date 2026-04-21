@@ -1,0 +1,40 @@
+{
+  "name": "@xpad/sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for the xpad.fun trading API — buy and sell tokens in 3 lines of code",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "peerDependencies": {
+    "ethers": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "ethers": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "ethers": "^6.13.0",
+    "typescript": "^5.4.0"
+  },
+  "keywords": [
+    "xpad",
+    "ethereum",
+    "defi",
+    "trading",
+    "bonding-curve",
+    "erc20"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xpad-fun/xpad-sdk"
+  }
+}
